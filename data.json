@@ -12,13 +12,17 @@
         },
         {
           "name": "Bistron kasvispiirakka",
-          "badges": ["L"],
-          "price": "3,00€"
+          "badges": [
+            "L"
+          ],
+          "price": "2,00€"
         },
         {
-          "name": "Täytetty croissant, eilinen",
-          "badges": ["L"],
-          "price": "2,50€"
+          "name": "Täytetty croissant, Juusto",
+          "badges": [
+            "L"
+          ],
+          "price": "3,50€"
         }
       ]
     },
@@ -26,23 +30,31 @@
       "name": "Makeaa",
       "items": [
         {
-          "name": "Omar-munkki, eilinen",
-          "badges": ["L"],
+          "name": "Omar-munkki",
+          "badges": [
+            "L"
+          ],
           "price": "2,50€"
         },
         {
           "name": "Korvapuusti",
-          "badges": ["L"],
+          "badges": [
+            "L"
+          ],
           "price": "3,00€"
         },
         {
-          "name": "Mustikkapiirakka",
-          "badges": ["L"],
+          "name": "Mustikkapiirakka, vaniljakastike",
+          "badges": [
+            "L"
+          ],
           "price": "3,00€"
         },
         {
           "name": "Kaneliässä-keksi",
-          "badges": ["L"],
+          "badges": [
+            "L"
+          ],
           "price": "0,20€"
         }
       ]
