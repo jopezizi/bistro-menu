@@ -8,7 +8,7 @@
         {
           "name": "Pizza Sandwich: Kinkku / Juusto",
           "badges": ["L"],
-          "price": "3,50€"
+          "price": "3,00€"
         },
         {
           "name": "Bistron kasvispiirakka",
@@ -16,9 +16,9 @@
           "price": "3,00€"
         },
         {
-          "name": "Täytetty croissant (eilinen)",
-          "badges": ["L"],
-          "price": "2,50€"
+          "name": "Kanapiiras",
+          "badges": ["L", "G"],
+          "price": "3,00€"
         }
       ]
     },
@@ -32,6 +32,11 @@
         },
         {
           "name": "Korvapuusti",
+          "badges": ["L"],
+          "price": "2,00€"
+        },
+        {
+          "name": "Omarmunkki",
           "badges": ["L"],
           "price": "3,00€"
         },
