@@ -6,23 +6,19 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Pizzaleipä: Kinkku",
-          "badges": [],
-          "price": "4,00€"
+          "name": "Pizza Sandwich: Kinkku / Juusto",
+          "badges": ["L"],
+          "price": "3,50€"
         },
         {
           "name": "Bistron kasvispiirakka",
-          "badges": [
-            "L"
-          ],
-          "price": "2,00€"
+          "badges": ["L"],
+          "price": "3,00€"
         },
         {
-          "name": "Täytetty croissant, Juusto",
-          "badges": [
-            "L"
-          ],
-          "price": "3,50€"
+          "name": "Täytetty croissant (eilinen)",
+          "badges": ["L"],
+          "price": "2,50€"
         }
       ]
     },
@@ -30,31 +26,18 @@
       "name": "Makeaa",
       "items": [
         {
-          "name": "Omar-munkki",
-          "badges": [
-            "L"
-          ],
-          "price": "2,50€"
+          "name": "Croissant: Mansikka-kerma",
+          "badges": ["L"],
+          "price": "3,50€"
         },
         {
           "name": "Korvapuusti",
-          "badges": [
-            "L"
-          ],
-          "price": "3,00€"
-        },
-        {
-          "name": "Mustikkapiirakka, vaniljakastike",
-          "badges": [
-            "L"
-          ],
+          "badges": ["L"],
           "price": "3,00€"
         },
         {
           "name": "Kaneliässä-keksi",
-          "badges": [
-            "L"
-          ],
+          "badges": ["L"],
           "price": "0,20€"
         }
       ]
