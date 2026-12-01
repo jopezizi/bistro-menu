@@ -6,7 +6,7 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Pizza Sandwich: Kinkku / Juusto",
+          "name": "Täytetty sämpylä",
           "badges": ["L"],
           "price": "3,00€"
         },
@@ -26,17 +26,17 @@
       "name": "Makeaa",
       "items": [
         {
-          "name": "Croissant: Mansikka-kerma",
+          "name": "Omar-munkki",
           "badges": ["L"],
-          "price": "3,50€"
+          "price": "3,00€"
         },
         {
           "name": "Korvapuusti",
           "badges": ["L"],
-          "price": "2,00€"
+          "price": "3,00€"
         },
         {
-          "name": "Omarmunkki",
+          "name": "Mansikkapiirakka",
           "badges": ["L"],
           "price": "3,00€"
         },
