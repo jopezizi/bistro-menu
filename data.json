@@ -1,2 +1,34 @@
 {
   "restaurant": "Elävä Bistro",
+  "updated": "2023-10-27",
+  "categories": [
+    {
+      "name": "Suolaista",
+      "items": [
+        { "name": "Kinkku-juustoleipä", "badges": ["L"], "price": "4,50€" },
+        { "name": "Vuohenjuustopiirakka", "badges": ["G"], "price": "5,20€" }
+      ]
+    },
+    {
+      "name": "Makeaa",
+      "items": [
+        { "name": "Korvapuusti", "badges": ["L"], "price": "3,20€" },
+        { "name": "Suklaakakku", "badges": ["G"], "price": "4,00€" }
+      ]
+    },
+    {
+      "name": "Kuumat juomat",
+      "items": [
+        { "name": "Tavallinen kahvi", "badges": [], "price": "2,00€" },
+        { "name": "Cappuccino", "badges": ["L"], "price": "3,50€" }
+      ]
+    },
+    {
+      "name": "Kylmät juomat",
+      "items": [
+        { "name": "Appelsiinimehu", "badges": [], "price": "2,80€" },
+        { "name": "Kivennäisvesi", "badges": [], "price": "2,50€" }
+      ]
+    }
+  ]
+}
