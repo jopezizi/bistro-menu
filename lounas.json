@@ -10,7 +10,39 @@
         "Chorizokeitto (L, G)",
         "Vegemakkarakeitto (VEG, G)"
       ]
+    },
+    {
+      "day": "Tiistai",
+      "date": "2026-12-01",
+      "items": [
+        "Ranskalainen kalakeitto (L, G)",
+        "Kookos-tofukeitto (VEG, G)"
+      ]
+    },
+    {
+      "day": "Keskiviikko",
+      "date": "2026-12-02",
+      "items": [
+        "Karjapaimenen jauhelihakeitto (L, G)",
+        "Lempeän mausteinen kikherne-porkkanakeitto (VEG, G)"
+      ]
+    },
+    {
+      "day": "Torstai",
+      "date": "2026-12-03",
+      "items": [
+        "Hernekeitto (L, G) ja pannari (L)",
+        "Kasvishernekeitto (VEG, G) ja pannari (L)"
+      ]
+    },
+    {
+      "day": "Perjantai",
+      "date": "2026-12-04",
+      "items": [
+        "Kanakeitto (L, G)",
+        "Kermainen metsäsienikeitto (VEG, G)"
+      ]
     }
   ],
-  "text": "Lounaslista 30.11.–4.12.2026:\n\nMaanantai\nChorizokeitto (L, G)\nVegemakkarakeitto (VEG, G)"
+  "text": "Lounaslista 30.11.–4.12.2026:\n\nMaanantai\nChorizokeitto (L, G)\nVegemakkarakeitto (VEG, G)\n\nTiistai\nRanskalainen kalakeitto (L, G)\nKookos-tofukeitto (VEG, G)\n\nKeskiviikko\nKarjapaimenen jauhelihakeitto (L, G)\nLempeän mausteinen kikherne-porkkanakeitto (VEG, G)\n\nTorstai\nHernekeitto (L, G) ja pannari (L)\nKasvishernekeitto (VEG, G) ja pannari (L)\n\nPerjantai\nKanakeitto (L, G)\nKermainen metsäsienikeitto (VEG, G)"
 }
