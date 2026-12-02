@@ -219,6 +219,16 @@
     font-size: 1.1rem;
     letter-spacing: 0.02em;
   }
+  input[type=date] {
+    font-family: 'Manrope', sans-serif; font-size: 1rem; padding: 10px 14px;
+    border: 2px solid var(--green); border-radius: 10px; background: #fff; color: var(--ink);
+  }
+  #lounas-text { min-height: 260px; }
+  pre#lounas-out {
+    background: #fff; border: 2px solid var(--green); border-radius: 10px;
+    padding: 14px 16px; white-space: pre-wrap; font-family: 'Manrope', sans-serif; line-height: 1.5;
+  }
+  .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
 </style>
 </head>
 <body>
@@ -226,6 +236,7 @@
   <div class="tabs">
     <button type="button" class="tab-btn active" id="tab-btn-menu" data-tab="menu">Menu</button>
     <button type="button" class="tab-btn" id="tab-btn-tarjous" data-tab="tarjous">Päivän tarjous</button>
+    <button type="button" class="tab-btn" id="tab-btn-lounas" data-tab="lounas">Viikon lounas</button>
   </div>
 
   <!-- ===================== MENU-VÄLILEHTI ===================== -->
@@ -299,6 +310,34 @@
     </div>
   </section>
 
+  <!-- ===================== LOUNAS-VÄLILEHTI ===================== -->
+  <section id="panel-lounas" class="tab-panel">
+    <h1>Viikon lounas</h1>
+    <p class="subtitle">
+      Valitse mikä tahansa viikon päivä, päivämäärät lasketaan maanantaista perjantaihin.
+      Kirjoitusvirheet korjataan automaattisesti lähetyksen jälkeen. Liitä päivät ja ruoat alle: päivän nimi omalle rivilleen ja ruoat sen alle, yksi per rivi.
+      Otsikkorivin ("Lounaslista ...") voi jättää pois, se luodaan automaattisesti.
+    </p>
+
+    <fieldset>
+      <label for="lounas-date">Viikko</label>
+      <input type="date" id="lounas-date">
+    </fieldset>
+
+    <fieldset>
+      <label for="lounas-text">Lounaat</label>
+      <textarea id="lounas-text" placeholder="Maanantai&#10;Chorizokeitto (L, G)&#10;Vegemakkarakeitto (VEG, G)&#10;&#10;Tiistai&#10;..."></textarea>
+    </fieldset>
+
+    <label for="lounas-out">Valmis lista</label>
+    <pre id="lounas-out"></pre>
+    <div class="btn-row">
+      <button type="button" id="lounas-copy">Kopioi teksti</button>
+      <button type="button" id="lounas-send">Lähetä lounaslista</button>
+    </div>
+    <p class="status" id="lounas-status" role="status" aria-live="polite"></p>
+  </section>
+
   <footer>
     <div class="logotype">Elävä Bistro</div>
   </footer>
@@ -309,7 +348,9 @@
   // ne tilapäisesti osoiterivillä: index.html?menuWebhook=...&tarjousWebhook=...
   const CONFIG = {
     menuWebhookUrl: 'https://hook.eu1.make.com/vjhss7c330rf356u774o6ehhkdcl3jan',
-    tarjousWebhookUrl: 'https://hook.eu1.make.com/rj7ajejygkgptuz94siv7cvyxjkaxcre'
+    tarjousWebhookUrl: 'https://hook.eu1.make.com/rj7ajejygkgptuz94siv7cvyxjkaxcre',
+    // TODO: luo Make-webhook lounaslistalle (ks. README) ja liitä URL tähän.
+    lounasWebhookUrl: ''
   };
 
   (function applyWebhookOverrides() {
@@ -587,6 +628,105 @@
       clearBtn.disabled = false;
     }
   });
+
+  // ---- Viikon lounas ----
+  // Hakija (esim. toinen agentti) voi täyttää kentän: document.getElementById('lounas-text').value = '...'
+  // ja dispatchata 'input'-tapahtuman. Lista näkyy id:ssä lounas-out. 
+  const DAYS = ['Maanantai', 'Tiistai', 'Keskiviikko', 'Torstai', 'Perjantai'];
+  const lDate = document.getElementById('lounas-date');
+  const lText = document.getElementById('lounas-text');
+  const lOut = document.getElementById('lounas-out');
+  const lStatus = document.getElementById('lounas-status');
+
+  const pad = n => String(n).padStart(2, '0');
+  const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  const fi = d => d.getDate() + '.' + (d.getMonth() + 1) + '.';
+
+  function mondayOf(d) {
+    const m = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+    m.setDate(m.getDate() - ((m.getDay() + 6) % 7));
+    return m;
+  }
+
+  function buildLounas() {
+    const [y, mo, da] = lDate.value.split('-').map(Number);
+    if (!y) return null;
+    const mon = mondayOf(new Date(y, mo - 1, da));
+    const fri = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + 4);
+    const title = 'Lounaslista ' + fi(mon) + '–' + fi(fri) + fri.getFullYear() + ':';
+
+    const days = [];
+    let cur = null;
+    for (const raw of lText.value.split('\n')) {
+      const line = raw.trim();
+      if (!line || /^lounaslista/i.test(line)) continue;
+      const idx = DAYS.findIndex(n => n.toLowerCase() === line.toLowerCase());
+      if (idx >= 0) {
+        cur = { day: DAYS[idx], date: iso(new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + idx)), items: [] };
+        days.push(cur);
+      } else if (cur) {
+        cur.items.push(line);
+      }
+    }
+    const text = [title].concat(days.map(d => '\n' + d.day + '\n' + d.items.join('\n'))).join('\n');
+    return { title, start: iso(mon), end: iso(fri), days, text };
+  }
+
+  function renderLounas() {
+    const l = buildLounas();
+    lOut.textContent = l ? l.text : '';
+    return l;
+  }
+
+  document.getElementById('lounas-copy').addEventListener('click', async () => {
+    const l = renderLounas();
+    if (!l) return;
+    try {
+      await navigator.clipboard.writeText(l.text);
+      lStatus.textContent = 'Kopioitu leikepöydälle.';
+      lStatus.className = 'status ok';
+    } catch (err) {
+      lStatus.textContent = 'Kopiointi epäonnistui: ' + err.message;
+      lStatus.className = 'status err';
+    }
+  });
+
+  document.getElementById('lounas-send').addEventListener('click', async () => {
+    const l = renderLounas();
+    if (!l || !l.days.length) return;
+    if (!CONFIG.lounasWebhookUrl) {
+      lStatus.textContent = 'Lounas-webhookia ei ole vielä asetettu (CONFIG.lounasWebhookUrl).';
+      lStatus.className = 'status err';
+      return;
+    }
+    lStatus.textContent = 'Lähetetään…';
+    lStatus.className = 'status';
+    try {
+      // Make korjaa kirjoitusvirheet (Gemini) ja kirjoittaa lounas.json:n repoon, kuten menussa.
+      const res = await fetch(CONFIG.lounasWebhookUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text: l.text, start: l.start, end: l.end })
+      });
+      if (!res.ok) throw new Error('Palvelin vastasi virheellä (HTTP ' + res.status + ')');
+      lStatus.textContent = 'Lounaslista lähetetty!';
+      lStatus.className = 'status ok';
+    } catch (err) {
+      lStatus.textContent = 'Lähetys epäonnistui: ' + err.message;
+      lStatus.className = 'status err';
+    }
+  });
+
+  lDate.addEventListener('input', renderLounas);
+  lText.addEventListener('input', renderLounas);
+
+  // La–su → ensi viikko, muuten kuluva viikko.
+  (function initLounasWeek() {
+    const now = new Date();
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + (now.getDay() % 6 === 0 ? 2 : 0));
+    lDate.value = iso(d);
+    renderLounas();
+  })();
 
   loadCurrentMenu();
   loadCurrentOffer();
