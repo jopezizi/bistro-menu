@@ -5,29 +5,90 @@
     {
       "name": "Suolaista",
       "items": [
-        { "name": "Kinkku-juustoleipä", "badges": ["L"], "price": "4,50€" },
-        { "name": "Vuohenjuustopiirakka", "badges": ["G"], "price": "5,20€" }
+        {
+          "name": "Täytetty sämpylä (eilinen)",
+          "badges": [
+            "L"
+          ],
+          "price": "2,50€"
+        },
+        {
+          "name": "Bistron kasvispiirakka",
+          "badges": [
+            "L"
+          ],
+          "price": "3,00€"
+        }
       ]
     },
     {
       "name": "Makeaa",
       "items": [
-        { "name": "Korvapuusti", "badges": ["L"], "price": "3,20€" },
-        { "name": "Suklaakakku", "badges": ["G"], "price": "4,00€" }
+        {
+          "name": "Korvapuusti",
+          "badges": [
+            "L"
+          ],
+          "price": "3,00€"
+        },
+        {
+          "name": "Mansikkapiirakka",
+          "badges": [
+            "L"
+          ],
+          "price": "2,50€"
+        },
+        {
+          "name": "Omar-munkki",
+          "badges": [
+            "L"
+          ],
+          "price": "3,00€"
+        },
+        {
+          "name": "Joulukakkupala",
+          "badges": [
+            "L"
+          ],
+          "price": "1,50€"
+        },
+        {
+          "name": "Keksi",
+          "badges": [
+            "L"
+          ],
+          "price": "0,20€"
+        }
       ]
     },
     {
       "name": "Kuumat juomat",
       "items": [
-        { "name": "Tavallinen kahvi", "badges": [], "price": "2,00€" },
-        { "name": "Cappuccino", "badges": ["L"], "price": "3,50€" }
+        {
+          "name": "Tavallinen kahvi",
+          "badges": [],
+          "price": "2,00€"
+        },
+        {
+          "name": "Tee",
+          "badges": [],
+          "price": "1,50€"
+        }
       ]
     },
     {
       "name": "Kylmät juomat",
       "items": [
-        { "name": "Appelsiinimehu", "badges": [], "price": "2,80€" },
-        { "name": "Kivennäisvesi", "badges": [], "price": "2,50€" }
+        {
+          "name": "Limpparit",
+          "badges": [],
+          "price": "3,00€"
+        },
+        {
+          "name": "Kivennäisvesi",
+          "badges": [],
+          "price": "2,50€"
+        }
       ]
     }
   ]
