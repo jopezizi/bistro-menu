@@ -1,48 +1,7 @@
 {
-  "title": "Lounaslista 7.12.–11.12.2026:",
-  "start": "2026-12-07",
-  "end": "2026-12-11",
-  "days": [
-    {
-      "day": "Maanantai",
-      "date": "2026-12-07",
-      "items": [
-        "Saksalainen kaiser-makkarakeitto (L,G)",
-        "Vegemakkarakeitto (Veg, G)"
-      ]
-    },
-    {
-      "day": "Tiistai",
-      "date": "2026-12-08",
-      "items": [
-        "Perinteinen kalakeitto (L,G)",
-        "Kookos-tofukeitto (VEG,G)"
-      ]
-    },
-    {
-      "day": "Keskiviikko",
-      "date": "2026-12-09",
-      "items": [
-        "Savupossukeitto (L,G)",
-        "Lempeän mausteinen kikherne-sellerikeitto (VEG,G)"
-      ]
-    },
-    {
-      "day": "Torstai",
-      "date": "2026-12-10",
-      "items": [
-        "Hernekeitto (L,G) ja pannari (L)",
-        "Kasvishernekeitto (VEG,G)"
-      ]
-    },
-    {
-      "day": "Perjantai",
-      "date": "2026-12-11",
-      "items": [
-        "Curry-kanakeitto (L,G)",
-        "Kermainen metsäsienikeitto (VEG,G)"
-      ]
-    }
-  ],
-  "text": "Lounaslista 7.12.–11.12.2026:\n\nMaanantai\nSaksalainen kaiser-makkarakeitto (L,G)\nVegemakkarakeitto (Veg, G)\n\nTiistai\nPerinteinen kalakeitto (L,G)\nKookos-tofukeitto (VEG,G)\n\nKeskiviikko\nSavupossukeitto (L,G)\nLempeän mausteinen kikherne-sellerikeitto (VEG,G)\n\nTorstai\nHernekeitto (L,G) ja pannari (L)\nKasvishernekeitto (VEG,G)\n\nPerjantai\nCurry-kanakeitto (L,G)\nKermainen metsäsienikeitto (VEG,G)"
+  "title": "",
+  "start": "",
+  "end": "",
+  "days": [],
+  "text": ""
 }
