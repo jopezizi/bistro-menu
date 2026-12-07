@@ -1,5 +1,81 @@
 {
   "restaurant": "Elävä Bistro",
-  "updated": "2023-10-27T12:00:00Z",
-  "categories": []
+  "updated": "2023-10-27",
+  "categories": [
+    {
+      "name": "Suolaista",
+      "items": [
+        {
+          "name": "Juustosämpylä",
+          "badges": ["L"],
+          "price": "3,50€"
+        },
+        {
+          "name": "Bistron kasvispiirakka",
+          "badges": ["L"],
+          "price": "2,00€"
+        },
+        {
+          "name": "Pizzaleipä: Kinkku",
+          "badges": [],
+          "price": "3,00€"
+        }
+      ]
+    },
+    {
+      "name": "Makeaa",
+      "items": [
+        {
+          "name": "Mansikkapiirakka",
+          "badges": ["L"],
+          "price": "2,00€"
+        },
+        {
+          "name": "Joulutorttu",
+          "badges": ["L"],
+          "price": "2,00€"
+        },
+        {
+          "name": "Biscoff Donitsi",
+          "badges": ["L"],
+          "price": "3,00€"
+        }
+      ]
+    },
+    {
+      "name": "Kuumat juomat",
+      "items": [
+        {
+          "name": "Kahvi",
+          "badges": [],
+          "price": "2,00€"
+        },
+        {
+          "name": "Tee",
+          "badges": [],
+          "price": "1,50€"
+        }
+      ]
+    },
+    {
+      "name": "Kylmät juomat",
+      "items": [
+        {
+          "name": "Virvokkeet",
+          "badges": [],
+          "price": "3,00€"
+        },
+        {
+          "name": "Vichy",
+          "badges": [],
+          "price": "2,50€"
+        },
+        {
+          "name": "Pillimehu",
+          "badges": [],
+          "price": "1,50€"
+        }
+      ]
+    }
+  ]
 }
