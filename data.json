@@ -6,12 +6,12 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Juustosämpylä",
+          "name": "Juustosämpylä (eilinen)",
           "badges": ["L"],
-          "price": "3,50€"
+          "price": "2,50€"
         },
         {
-          "name": "Bistron kasvispiirakka",
+          "name": "Kasvispiirakka",
           "badges": ["L"],
           "price": "2,00€"
         },
@@ -54,6 +54,11 @@
           "name": "Tee",
           "badges": [],
           "price": "1,50€"
+        },
+        {
+          "name": "Erikoiskahvit & kaakao automaatista",
+          "badges": [],
+          "price": "3,00€"
         }
       ]
     },
