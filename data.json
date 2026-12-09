@@ -6,19 +6,14 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Juustosämpylä (eilinen)",
-          "badges": ["L"],
-          "price": "2,50€"
+          "name": "Croissant",
+          "badges": [],
+          "price": "2,00€"
         },
         {
           "name": "Kasvispiirakka",
           "badges": ["L"],
           "price": "2,00€"
-        },
-        {
-          "name": "Pizzaleipä: Kinkku",
-          "badges": [],
-          "price": "3,00€"
         }
       ]
     },
