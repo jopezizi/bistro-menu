@@ -1,7 +1,48 @@
 {
-  "title": "",
-  "start": "",
-  "end": "",
-  "days": [],
-  "text": ""
+  "title": "Lounaslista 14.12.–18.12.2026:",
+  "start": "2026-12-14",
+  "end": "2026-12-18",
+  "days": [
+    {
+      "day": "Maanantai",
+      "date": "2026-12-14",
+      "items": [
+        "Perinteinen nakkikeitto ( L,G)",
+        "Meksikolainen tomaatti-papukeitto (L,VEG)"
+      ]
+    },
+    {
+      "day": "Tiistai",
+      "date": "2026-12-15",
+      "items": [
+        "Välimerellinen kalakeitto (L,G)",
+        "Kookos-tofukeitto (L, VEG)"
+      ]
+    },
+    {
+      "day": "Keskiviikko",
+      "date": "2026-12-16",
+      "items": [
+        "Italialainen lihapullakeitto (L,G)",
+        "Lempeän mausteinen porkkana-linssikeitto (L,VEG)"
+      ]
+    },
+    {
+      "day": "Torstai",
+      "date": "2026-12-17",
+      "items": [
+        "Hernekeitto (L,G) ja pannari (L)",
+        "Kasvishernekeitto (L,VEG)"
+      ]
+    },
+    {
+      "day": "Perjantai",
+      "date": "2026-12-18",
+      "items": [
+        "Kana-kookoskeitto (L,G)",
+        "Kermainen sienikeitto (L,VEG)"
+      ]
+    }
+  ],
+  "text": "Lounaslista 14.12.–18.12.2026:\n\nMaanantai\nPerinteinen nakkikeitto ( L,G)\nMeksikolainen tomaatti-papukeitto (L,VEG)\n\nTiistai\nVälimerellinen kalakeitto (L,G)\nKookos-tofukeitto (L, VEG)\n\nKeskiviikko\nItalialainen lihapullakeitto (L,G)\nLempeän mausteinen porkkana-linssikeitto (L,VEG)\n\nTorstai\nHernekeitto (L,G) ja pannari (L)\nKasvishernekeitto (L,VEG)\n\nPerjantai\nKana-kookoskeitto (L,G)\nKermainen sienikeitto (L,VEG)"
 }
