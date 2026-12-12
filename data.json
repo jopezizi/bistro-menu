@@ -1,19 +1,19 @@
 {
   "restaurant": "Elävä Bistro",
-  "updated": "2023-11-20",
+  "updated": "2023-10-27",
   "categories": [
     {
       "name": "Suolaista",
       "items": [
         {
-          "name": "Täytetty sämpylä (eilinen)",
+          "name": "Juustobagel",
           "badges": ["L"],
-          "price": "2,50€"
+          "price": "3,50€"
         },
         {
-          "name": "Liha-riisipasteija",
-          "badges": ["L"],
-          "price": "1,00€"
+          "name": "Kasvispiiras",
+          "badges": ["G", "L"],
+          "price": "3,00€"
         },
         {
           "name": "Pizzaviipale (kinkku-tomaatti)",
@@ -26,19 +26,19 @@
       "name": "Makeaa",
       "items": [
         {
-          "name": "Munkkirinkilä (eilinen)",
-          "badges": ["L"],
+          "name": "Kookospallo",
+          "badges": ["Veg", "G"],
           "price": "1,00€"
         },
         {
-          "name": "Joulutorttu",
-          "badges": ["L"],
-          "price": "2,00€"
-        },
-        {
-          "name": "Biscoff-donitsi",
+          "name": "Mansikkapiirakka",
           "badges": ["L"],
           "price": "3,00€"
+        },
+        {
+          "name": "Kanelikierrepulla",
+          "badges": ["L"],
+          "price": "3,50€"
         }
       ]
     },
