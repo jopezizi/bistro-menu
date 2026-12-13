@@ -6,18 +6,25 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Juustobageli",
-          "badges": ["L"],
+          "name": "Juustobagel",
+          "badges": [
+            "L"
+          ],
           "price": "3,50€"
         },
         {
           "name": "Kasvispiiras",
-          "badges": ["G", "L"],
+          "badges": [
+            "G",
+            "L"
+          ],
           "price": "3,00€"
         },
         {
-          "name": "Bistron ilmakuivattukinkkupiirakka",
-          "badges": ["L"],
+          "name": "Bistron kinkkupiirakka",
+          "badges": [
+            "L"
+          ],
           "price": "3,50€"
         }
       ]
@@ -27,17 +34,24 @@
       "items": [
         {
           "name": "Kookospallo",
-          "badges": ["Veg", "G"],
+          "badges": [
+            "Veg",
+            "G"
+          ],
           "price": "1,00€"
         },
         {
           "name": "Mansikkapiirakka",
-          "badges": ["L"],
+          "badges": [
+            "L"
+          ],
           "price": "3,00€"
         },
         {
           "name": "Kanelikierrepulla",
-          "badges": ["L"],
+          "badges": [
+            "L"
+          ],
           "price": "3,50€"
         },
         {
