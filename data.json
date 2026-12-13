@@ -18,7 +18,7 @@
             "G",
             "L"
           ],
-          "price": "3,00€"
+          "price": "2,00€"
         },
         {
           "name": "Bistron kinkkupiirakka",
@@ -52,7 +52,14 @@
           "badges": [
             "L"
           ],
-          "price": "3,50€"
+          "price": "2,50€"
+        },
+        {
+          "name": "Munkkirinkeli",
+          "badges": [
+            "L"
+          ],
+          "price": "3,00€"
         },
         {
           "name": "Keksi",
