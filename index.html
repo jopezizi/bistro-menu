@@ -694,6 +694,13 @@
   document.getElementById('lounas-send').addEventListener('click', async () => {
     const l = renderLounas();
     if (!l || !l.days.length) return;
+    // Kasvisruoalla ei voi olla maitomerkintää L: VEG-merkintä tarkoittaa vegaania, ja se on aiemmin päätynyt listalle väärin (L,VEG)
+    const virheet = l.days.flatMap(d => d.items.filter(t => /\([^)]*\bVEG\b[^)]*\)/i.test(t) && /\([^)]*\bL\b[^)]*\bVEG\b|\([^)]*\bVEG\b[^)]*\bL\b/i.test(t)).map(t => d.day + ': ' + t));
+    if (virheet.length) {
+      lStatus.textContent = 'Tarkista merkinnät, VEG ja L eivät mene yhteen: ' + virheet.join('; ');
+      lStatus.className = 'status err';
+      return;
+    }
     if (!CONFIG.lounasWebhookUrl) {
       lStatus.textContent = 'Lounas-webhookia ei ole vielä asetettu (CONFIG.lounasWebhookUrl).';
       lStatus.className = 'status err';
