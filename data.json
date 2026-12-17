@@ -1,19 +1,14 @@
 {
   "restaurant": "Elävä Bistro",
-  "updated": "2023-10-27T12:00:00Z",
+  "updated": "2023-10-27",
   "categories": [
     {
       "name": "Suolaista",
       "items": [
         {
-          "name": "Pizzaleipä juustotäytteellä",
+          "name": "Täytetty juustosämpylä",
           "badges": ["L"],
-          "price": "4,00€"
-        },
-        {
-          "name": "Kasvispiiras",
-          "badges": ["G", "L"],
-          "price": "2,00€"
+          "price": "3,50€"
         },
         {
           "name": "Bistron kinkkupiirakka",
@@ -31,14 +26,24 @@
           "price": "1,00€"
         },
         {
-          "name": "Mansikkapiirakka",
+          "name": "Omenapiirakka",
           "badges": ["L"],
-          "price": "2,00€"
+          "price": "3,00€"
         },
         {
           "name": "Pipari-dallaspulla",
           "badges": ["L"],
           "price": "3,00€"
+        },
+        {
+          "name": "Joulutorttu",
+          "badges": ["L"],
+          "price": "2,00€"
+        },
+        {
+          "name": "Joulukakku-pala",
+          "badges": ["L"],
+          "price": "1,00€"
         },
         {
           "name": "Keksi",
