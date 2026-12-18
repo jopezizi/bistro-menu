@@ -1,48 +1,46 @@
 {
-  "title": "Lounaslista 14.12.–18.12.2026:",
-  "start": "2026-12-14",
-  "end": "2026-12-18",
+  "title": "Lounaslista 21.12.–25.12.2026:",
+  "start": "2026-12-21",
+  "end": "2026-12-25",
   "days": [
     {
       "day": "Maanantai",
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "items": [
-        "Perinteinen nakkikeitto ( L,G)",
-        "Meksikolainen tomaatti-papukeitto (VEG,G)"
+        "Samettinen riistakeitto (L,G)",
+        "Curry-riistakeitto (VEG,G)"
       ]
     },
     {
       "day": "Tiistai",
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "items": [
-        "Välimerellinen kalakeitto (L,G)",
+        "Kalaseljanka (L,G)",
         "Kookos-tofukeitto (VEG,G)"
       ]
     },
     {
       "day": "Keskiviikko",
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "items": [
-        "Italialainen lihapullakeitto (L,G)",
-        "Lempeän mausteinen porkkana-linssikeitto (VEG,G)"
+        "Meksikolainen Con Carne lihapullakeitto (L,G)",
+        "Härkis-perunavelli (VEG,G)"
       ]
     },
     {
       "day": "Torstai",
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "items": [
-        "Hernekeitto (L,G) ja pannari (L)",
-        "Kasvishernekeitto (VEG,G)"
+        "Suljettu"
       ]
     },
     {
       "day": "Perjantai",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
-        "Kana-kookoskeitto (L,G)",
-        "Kermainen sienikeitto (VEG,G)"
+        "Suljettu"
       ]
     }
   ],
-  "text": "Lounaslista 14.12.–18.12.2026:\n\nMaanantai\nPerinteinen nakkikeitto ( L,G)\nMeksikolainen tomaatti-papukeitto (VEG,G)\n\nTiistai\nVälimerellinen kalakeitto (L,G)\nKookos-tofukeitto (VEG,G)\n\nKeskiviikko\nItalialainen lihapullakeitto (L,G)\nLempeän mausteinen porkkana-linssikeitto (VEG,G)\n\nTorstai\nHernekeitto (L,G) ja pannari (L)\nKasvishernekeitto (VEG,G)\n\nPerjantai\nKana-kookoskeitto (L,G)\nKermainen sienikeitto (VEG,G)"
+  "text": "Lounaslista 21.12.–25.12.2026:\n\nMaanantai\nSamettinen riistakeitto (L,G)\nCurry-riistakeitto (VEG,G)\n\nTiistai\nKalaseljanka (L,G)\nKookos-tofukeitto (VEG,G)\n\nKeskiviikko\nMeksikolainen Con Carne lihapullakeitto (L,G)\nHärkis-perunavelli (VEG,G)\n\nTorstai\nSuljettu\n\nPerjantai\nSuljettu"
 }
