@@ -6,14 +6,24 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Täytetty juustosämpylä (eilinen)",
-          "badges": ["L"],
-          "price": "2,50€"
-        },
-        {
-          "name": "Pizzaleipä (pepperoni)",
+          "name": "Pizzaleipä",
           "badges": [],
           "price": "3,50€"
+        },
+        {
+          "name": "Liha-riisipasteija",
+          "badges": [
+            "L"
+          ],
+          "price": "1,00€"
+        },
+        {
+          "name": "Kasvispiiras",
+          "badges": [
+            "L",
+            "G"
+          ],
+          "price": "2,50€"
         }
       ]
     },
@@ -21,24 +31,32 @@
       "name": "Makeaa",
       "items": [
         {
-          "name": "Kookospallo",
-          "badges": ["Veg", "G"],
+          "name": "Kookos- / suklaapallo",
+          "badges": [
+            "G"
+          ],
           "price": "1,00€"
         },
         {
           "name": "Omenapiirakka",
-          "badges": ["L"],
-          "price": "2,50€"
+          "badges": [
+            "L"
+          ],
+          "price": "2,00€"
         },
         {
-          "name": "Joulutorttu",
-          "badges": ["L"],
+          "name": "Kampaviineri",
+          "badges": [
+            "L"
+          ],
           "price": "2,00€"
         },
         {
           "name": "Joulukakkupala",
-          "badges": ["L"],
-          "price": "1,00€"
+          "badges": [
+            "L"
+          ],
+          "price": "0,50€"
         },
         {
           "name": "Keksi",
