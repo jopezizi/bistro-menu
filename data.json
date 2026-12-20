@@ -6,16 +6,16 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Pizzaleipä",
+          "name": "Pizza sandwich: juusto",
           "badges": [],
-          "price": "3,50€"
+          "price": "4,00€"
         },
         {
-          "name": "Liha-riisipasteija",
+          "name": "Talon piirakka: ilmakuivattu kinkku-kasvis",
           "badges": [
             "L"
           ],
-          "price": "1,00€"
+          "price": "3,50€"
         },
         {
           "name": "Kasvispiiras",
@@ -33,23 +33,32 @@
         {
           "name": "Kookos- / suklaapallo",
           "badges": [
+            "Veg",
             "G"
           ],
           "price": "1,00€"
         },
         {
-          "name": "Omenapiirakka",
+          "name": "Biscoff-munkki",
+          "badges": [
+            "L"
+          ],
+          "price": "3,50€"
+        },
+        {
+          "name": "Joulutorttu",
           "badges": [
             "L"
           ],
           "price": "2,00€"
         },
         {
-          "name": "Kampaviineri",
+          "name": "Joulutorttu",
           "badges": [
-            "L"
+            "L",
+            "G"
           ],
-          "price": "2,00€"
+          "price": "2,50€"
         },
         {
           "name": "Joulukakkupala",
