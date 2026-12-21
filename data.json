@@ -6,7 +6,7 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Pizza sandwich: juusto",
+          "name": "Pizzaleipä: pepperoni",
           "badges": [],
           "price": "4,00€"
         },
@@ -59,13 +59,6 @@
             "G"
           ],
           "price": "2,50€"
-        },
-        {
-          "name": "Joulukakkupala",
-          "badges": [
-            "L"
-          ],
-          "price": "0,50€"
         },
         {
           "name": "Keksi",
