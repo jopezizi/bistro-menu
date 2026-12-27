@@ -5,33 +5,86 @@
     {
       "name": "Suolaista",
       "items": [
-        { "name": "Täytetty sämpylä", "badges": ["L"], "price": "3,50€" },
-        { "name": "Lihapasteija", "badges": ["L"], "price": "1,00€" }
+        {
+          "name": "Täytetty sämpylä (eilinen)",
+          "badges": ["L"],
+          "price": "2,50€"
+        },
+        {
+          "name": "Lihapasteija",
+          "badges": ["L"],
+          "price": "1,00€"
+        }
       ]
     },
     {
       "name": "Makeaa",
       "items": [
-        { "name": "Kookos- / suklaapallo", "badges": ["Veg", "G"], "price": "1,00€" },
-        { "name": "Biscoff-munkki", "badges": ["L"], "price": "3,00€" },
-        { "name": "Munkkirinkilä", "badges": ["L"], "price": "3,00€" },
-        { "name": "Keksi", "badges": [], "price": "0,20€" }
+        {
+          "name": "Kookos- / suklaapallo",
+          "badges": ["Veg", "G"],
+          "price": "1,00€"
+        },
+        {
+          "name": "Biscoff-munkki",
+          "badges": ["L"],
+          "price": "3,00€"
+        },
+        {
+          "name": "Kanelikierrepulla",
+          "badges": ["L"],
+          "price": "3,00€"
+        },
+        {
+          "name": "Munkkirinkilä (eilinen)",
+          "badges": ["L"],
+          "price": "1,00€"
+        },
+        {
+          "name": "Keksi",
+          "badges": [],
+          "price": "0,20€"
+        }
       ]
     },
     {
       "name": "Kuumat juomat",
       "items": [
-        { "name": "Kahvi", "badges": [], "price": "2,00€" },
-        { "name": "Tee", "badges": [], "price": "1,50€" },
-        { "name": "Erikoiskahvit & kaakao automaatista", "badges": [], "price": "3,00€" }
+        {
+          "name": "Kahvi",
+          "badges": [],
+          "price": "2,00€"
+        },
+        {
+          "name": "Tee",
+          "badges": [],
+          "price": "1,50€"
+        },
+        {
+          "name": "Erikoiskahvit & kaakao automaatista",
+          "badges": [],
+          "price": "3,00€"
+        }
       ]
     },
     {
       "name": "Kylmät juomat",
       "items": [
-        { "name": "Virvokkeet", "badges": [], "price": "3,00€" },
-        { "name": "Vichy", "badges": [], "price": "2,50€" },
-        { "name": "Pillimehu", "badges": [], "price": "1,50€" }
+        {
+          "name": "Virvokkeet",
+          "badges": [],
+          "price": "3,00€"
+        },
+        {
+          "name": "Vichy",
+          "badges": [],
+          "price": "2,50€"
+        },
+        {
+          "name": "Pillimehu",
+          "badges": [],
+          "price": "1,50€"
+        }
       ]
     }
   ]
