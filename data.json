@@ -6,14 +6,19 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Täytetty sämpylä (eilinen)",
+          "name": "Täytetty juustosämpylä",
           "badges": ["L"],
-          "price": "2,50€"
+          "price": "3,50€"
         },
         {
-          "name": "Lihapasteija",
+          "name": "Pizzaleipä (pepperoni)",
+          "badges": [],
+          "price": "4,00€"
+        },
+        {
+          "name": "Bistron kinkkupiirakka",
           "badges": ["L"],
-          "price": "1,00€"
+          "price": "3,00€"
         }
       ]
     },
@@ -28,17 +33,12 @@
         {
           "name": "Biscoff-munkki",
           "badges": ["L"],
-          "price": "3,00€"
+          "price": "2,00€"
         },
         {
           "name": "Kanelikierrepulla",
           "badges": ["L"],
           "price": "3,00€"
-        },
-        {
-          "name": "Munkkirinkilä (eilinen)",
-          "badges": ["L"],
-          "price": "1,00€"
         },
         {
           "name": "Keksi",
