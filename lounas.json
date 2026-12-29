@@ -1,47 +1,39 @@
 {
-  "title": "Lounaslista 28.12.–1.1.2027:",
-  "start": "2026-12-28",
-  "end": "2027-01-01",
+  "title": "Lounaslista 4.1.–8.1.2027:",
+  "start": "2027-01-04",
+  "end": "2027-01-08",
   "days": [
     {
-      "day": "Maanantai",
-      "date": "2026-12-28",
-      "items": [
-        "Kermainen kalakeitto (L,G)",
-        "Tomaatti-papukeitto (VEG,G)"
-      ]
-    },
-    {
       "day": "Tiistai",
-      "date": "2026-12-29",
+      "date": "2027-01-05",
       "items": [
-        "Krakovanmakkarakeitto (L,G)",
-        "Porkkana-linssikeitto (VEG,G)"
+        "Perinteinen kalakeitto (L, G)",
+        "Porkkana-tofukeitto (VEG, G)"
       ]
     },
     {
       "day": "Keskiviikko",
-      "date": "2026-12-30",
+      "date": "2027-01-06",
       "items": [
-        "Jauhelihagulassi (L,G)",
-        "Soija-perunavelli (VEG,G)"
+        "Loppiainen"
       ]
     },
     {
       "day": "Torstai",
-      "date": "2026-12-31",
+      "date": "2027-01-07",
       "items": [
-        "Hernekeitto (L,G) ja pannari (L)",
-        "Kasvishernekeitto (VEG,G)"
+        "Hernekeitto (L, G) ja pannukakku (L)",
+        "Kasvishernekeitto (VEG, G)"
       ]
     },
     {
       "day": "Perjantai",
-      "date": "2027-01-01",
+      "date": "2027-01-08",
       "items": [
-        "Suljettu"
+        "Kookos-kanakeitto (L, G)",
+        "Tomaatti-papukeitto (VEG, G)"
       ]
     }
   ],
-  "text": "Lounaslista 28.12.–1.1.2027:\n\nMaanantai\nKermainen kalakeitto (L,G)\nTomaatti-papukeitto (VEG,G)\n\nTiistai\nKrakovanmakkarakeitto (L,G)\nPorkkana-linssikeitto (VEG,G)\n\nKeskiviikko\nJauhelihagulassi (L,G)\nSoija-perunavelli (VEG,G)\n\nTorstai\nHernekeitto (L,G) ja pannari (L)\nKasvishernekeitto (VEG,G)\n\nPerjantai\nSuljettu"
+  "text": "Lounaslista 4.1.–8.1.2027:\n\nTiistai\nPerinteinen kalakeitto (L, G)\nPorkkana-tofukeitto (VEG, G)\n\nKeskiviikko\nLoppiainen\n\nTorstai\nHernekeitto (L, G) ja pannukakku (L)\nKasvishernekeitto (VEG, G)\n\nPerjantai\nKookos-kanakeitto (L, G)\nTomaatti-papukeitto (VEG, G)"
 }
