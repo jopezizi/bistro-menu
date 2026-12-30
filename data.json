@@ -6,17 +6,17 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Täytetty sämpylä",
+          "name": "Täytetty sämpylä (eilinen)",
           "badges": ["L"],
-          "price": "3,50€"
+          "price": "2,50€"
         },
         {
           "name": "Kinkkunyytti",
           "badges": [],
-          "price": "3,50€"
+          "price": "3,00€"
         },
         {
-          "name": "Bistron kinkkupiirakka",
+          "name": "Tomaatti-pestotwist",
           "badges": ["L"],
           "price": "3,00€"
         }
@@ -38,7 +38,7 @@
         {
           "name": "Voisilmäpulla",
           "badges": ["L"],
-          "price": "3,00€"
+          "price": "2,00€"
         },
         {
           "name": "Keksi",
