@@ -648,6 +648,8 @@
     return m;
   }
 
+  let lVaroitettu = '';
+
   function buildLounas() {
     const [y, mo, da] = lDate.value.split('-').map(Number);
     if (!y) return null;
@@ -657,13 +659,23 @@
 
     const days = [];
     let cur = null;
+    const lisaa = nimi => {
+      const idx = DAYS.findIndex(n => n.toLowerCase() === nimi.toLowerCase());
+      cur = { day: DAYS[idx], date: iso(new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + idx)), items: [] };
+      days.push(cur);
+    };
+    // Päivä tunnistetaan rivin alusta myös muodoissa "Maanantai 4.1.", "Maanantai:" ja "Maanantai Suljettu".
+    // Aiemmin vain pelkkä päivän nimi kelpasi, ja muu rivi pudotti päivän ruokineen ilman varoitusta (29.12.2026).
+    const PAIVA = new RegExp('^(' + DAYS.join('|') + ')(?![a-zåäö])\\s*(?:\\d{1,2}\\.\\s*\\d{1,2}\\.?(?:\\d{4})?)?\\s*[:.–-]*\\s*(.*)$', 'i');
     for (const raw of lText.value.split('\n')) {
-      const line = raw.trim();
-      if (!line || /^lounaslista/i.test(line)) continue;
-      const idx = DAYS.findIndex(n => n.toLowerCase() === line.toLowerCase());
-      if (idx >= 0) {
-        cur = { day: DAYS[idx], date: iso(new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + idx)), items: [] };
-        days.push(cur);
+      let line = raw.replace(/[\u200b-\u200f\ufeff*_]/g, '').trim();
+      // Otsikkorivi ohitetaan, mutta samalla rivillä oleva päivä säilyy
+      if (/^lounaslista/i.test(line)) line = (line.match(new RegExp('(?:' + DAYS.join('|') + ')(?![a-zåäö]).*$', 'i')) || [''])[0];
+      if (!line) continue;
+      const m = line.match(PAIVA);
+      if (m) {
+        lisaa(m[1]);
+        if (m[2]) cur.items.push(m[2]);
       } else if (cur) {
         cur.items.push(line);
       }
@@ -698,6 +710,14 @@
     const virheet = l.days.flatMap(d => d.items.filter(t => /\([^)]*\bVEG\b[^)]*\)/i.test(t) && /\([^)]*\bL\b[^)]*\bVEG\b|\([^)]*\bVEG\b[^)]*\bL\b/i.test(t)).map(t => d.day + ': ' + t));
     if (virheet.length) {
       lStatus.textContent = 'Tarkista merkinnät, VEG ja L eivät mene yhteen: ' + virheet.join('; ');
+      lStatus.className = 'status err';
+      return;
+    }
+    // Puuttuva tai tyhjä päivä: toinen painallus samalla listalla lähettää silti
+    const puuttuu = DAYS.filter(n => !l.days.some(d => d.day === n && d.items.length));
+    if (puuttuu.length && lVaroitettu !== l.text) {
+      lVaroitettu = l.text;
+      lStatus.textContent = 'Listasta puuttuu: ' + puuttuu.join(', ') + '. Jos bistro on silloin kiinni, kirjoita päivän alle "Suljettu". Lähetä silti painamalla uudelleen.';
       lStatus.className = 'status err';
       return;
     }
