@@ -7,41 +7,41 @@
       "day": "Maanantai",
       "date": "2027-01-04",
       "items": [
-        "Chorizokeitto (L,G)",
-        "Vegemakkarakeitto (VEG,G)"
+        "Chorizokeitto (L, G)",
+        "Muu makkarakeitto (VEG, G)"
       ]
     },
     {
       "day": "Tiistai",
       "date": "2027-01-05",
       "items": [
-        "Perinteinen kalakeitto (L,G)",
-        "Porkkana-tofukeitto (VEG,G)"
+        "Perinteinen kalakeitto (L; G)",
+        "Porkkana-tofukeitto (VEG, G)"
       ]
     },
     {
       "day": "Keskiviikko",
       "date": "2027-01-06",
       "items": [
-        "Loppiainen"
+        "Suljettu"
       ]
     },
     {
       "day": "Torstai",
       "date": "2027-01-07",
       "items": [
-        "Hernekeitto (L,G) ja pannari (L)",
-        "Kasvishernekeitto (VEG,G)"
+        "Hernekeitto (L, G) ja pannari (L)",
+        "Kasvishernekeitto (VEG, G)"
       ]
     },
     {
       "day": "Perjantai",
       "date": "2027-01-08",
       "items": [
-        "Kookos-kanakeitto (L,G)",
-        "Tomaatti-papukeitto (VEG,G)"
+        "Kookos-kanakeitto (L; G)",
+        "Tomaatti-papukeitto (VEG, G)"
       ]
     }
   ],
-  "text": "Lounaslista 4.1.–8.1.2027:\n\nMaanantai\nChorizokeitto (L,G)\nVegemakkarakeitto (VEG,G)\n\nTiistai\nPerinteinen kalakeitto (L,G)\nPorkkana-tofukeitto (VEG,G)\n\nKeskiviikko\nLoppiainen\n\nTorstai\nHernekeitto (L,G) ja pannari (L)\nKasvishernekeitto (VEG,G)\n\nPerjantai\nKookos-kanakeitto (L,G)\nTomaatti-papukeitto (VEG,G)"
+  "text": "Lounaslista 4.1.–8.1.2027:\n\nMaanantai\nChorizokeitto (L, G)\nMuu makkarakeitto (VEG, G)\n\nTiistai\nPerinteinen kalakeitto (L; G)\nPorkkana-tofukeitto (VEG, G)\n\nKeskiviikko\nSuljettu\n\nTorstai\nHernekeitto (L, G) ja pannari (L)\nKasvishernekeitto (VEG, G)\n\nPerjantai\nKookos-kanakeitto (L; G)\nTomaatti-papukeitto (VEG, G)"
 }
