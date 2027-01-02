@@ -6,24 +6,19 @@
       "name": "Suolaista",
       "items": [
         {
-          "name": "Täytetty sämpylä",
+          "name": "Bagel, juusto",
           "badges": ["L"],
-          "price": "2,00€"
+          "price": "4,00€"
         },
         {
-          "name": "Bistron kinkku-kasvispiirakka",
+          "name": "Pizzapala",
           "badges": ["L"],
-          "price": "2,00€"
+          "price": "2,50€"
         },
         {
-          "name": "Tomaatti-pesto twist",
+          "name": "Tomaatti-pestotwist",
           "badges": ["L"],
-          "price": "2,00€"
-        },
-        {
-          "name": "Kinkkunyytti",
-          "badges": ["L"],
-          "price": "2,00€"
+          "price": "3,00€"
         }
       ]
     },
@@ -31,19 +26,19 @@
       "name": "Makeaa",
       "items": [
         {
-          "name": "Marjapiirakka",
-          "badges": ["L", "G"],
+          "name": "Suklaapallo",
+          "badges": ["VEG", "G"],
           "price": "1,00€"
         },
         {
-          "name": "Voisilmäpulla",
+          "name": "Kanelikierrepulla",
           "badges": ["L"],
-          "price": "2,00€"
+          "price": "3,50€"
         },
         {
           "name": "Biscoff-donitsi",
           "badges": ["L"],
-          "price": "2,00€"
+          "price": "3,50€"
         }
       ]
     },
